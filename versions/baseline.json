@@ -1,11 +1,11 @@
 {
   "default": {
     "cc-comms": {
-      "baseline": "5.5.3",
+      "baseline": "5.6.0",
       "port-version": 0
     },
     "cc-commsdsl": {
-      "baseline": "8.1.1",
+      "baseline": "8.2.0",
       "port-version": 0
     },
     "cc-mqtt311": {
