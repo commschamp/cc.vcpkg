@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO commschamp/comms
-    REF v5.5.3
-    SHA512 9cc085f108dcfec1444a8f80ec73f29b87b058bcb8e4de6a60553fde3e3f7de8d1f4a5446ec875a1d2b626ea69fa6037b8e0c7ce2609eb2807be10843a5afa3b
+    REF v5.6
+    SHA512 9f40d540a0c50a39589063e019984e863b126caab563c5eeb432a3cef65babd567df5cdc4800919eaee76f316dfdea120dc00861b7657305b7ece98812c4e1be
     HEAD_REF master
 )
 

@@ -1,11 +1,11 @@
 {
   "default": {
     "cc-comms": {
-      "baseline": "5.5.3",
+      "baseline": "5.6.0",
       "port-version": 0
     },
     "cc-commsdsl": {
-      "baseline": "8.1.1",
+      "baseline": "8.2.0",
       "port-version": 0
     },
     "cc-mqtt311": {
@@ -29,7 +29,7 @@
       "port-version": 0
     },
     "cc-mqttsn-libs": {
-      "baseline": "2.0.13",
+      "baseline": "2.0.14",
       "port-version": 0
     },
     "cc-ublox": {
